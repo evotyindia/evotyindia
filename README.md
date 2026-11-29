@@ -1,120 +1,171 @@
 <div align="center">
 
-<!-- Neon / Futuristic Hero -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:101125,50:34316d,100:7F7FFF&text=Aryan%20Yadav&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=Developer%20%7C%20AI%20Explorer%20%7C%20Creative%20Builder&descAlignY=59&descSize=18&animation=fadeIn" width="100%" alt="Aryan Yadav header" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1224,100:1a1443&height=120&section=header&text=Aryan%20Yadav&fontSize=46&fontColor=16f2b3&animation=fadeIn" alt="header" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7F7FFF&center=true&vCenter=true&width=780&lines=Building+useful+things+with+code.;AI+%2B+Full-Stack+%2B+Automation.;Curiosity+into+code.+Ideas+into+impact." alt="Animated introduction" />
 
-<p align="center">
-  <a href="https://github.com/evotyindia"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-evotyindia-0d1224?style=for-the-badge&logo=github&logoColor=16f2b3" /></a>
-  <a href="https://www.linkedin.com/in/evotyindia/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0d1224?style=for-the-badge&logo=linkedin&logoColor=16f2b3" /></a>
-  <a href="mailto:arryaan30@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-arryaan30%40gmail.com-0d1224?style=for-the-badge&logo=gmail&logoColor=16f2b3" /></a>
+<p>
+<a href="https://github.com/evotyindia"><img src="https://img.shields.io/badge/GitHub-181825?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/evotyindia/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:arryaan30@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect-7F7FFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=700&color=16F2B3&center=true&vCenter=true&width=680&lines=Curious+mind.+Hands-on+builder.;Problem+solver+%E2%80%A2+Leadership+%26+team+coordination.;Learning+by+building+%E2%80%A2+Shipping+consistently." alt="typing" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=evotyindia&label=Profile%20Views&color=7F7FFF&style=flat-square" alt="Profile views" />
 
 </div>
 
----
+## 👋 About Me
 
-## About Me
+I'm **Aryan Yadav**, a BCA student at **The NorthCap University, Gurugram**, who enjoys transforming ambitious ideas into practical software. My interests sit at the intersection of **AI/ML, full-stack development, automation, cloud, and human-centered design**.
 
-I’m **Aryan Yadav** — a curious mind and hands-on builder who turns ideas into real, working products.
+- 🎓 **BCA | 9.81 CGPA** — curious about how systems work, and even more curious about building them.
+- 🧠 Exploring **medical AI, explainable ML, multimodal systems, and agentic workflows**.
+- 🛠️ Building with **Next.js, React, Python, JavaScript/TypeScript, Firebase, and n8n**.
+- 🌱 Interested in **tech with real-world impact**, from smarter agriculture to accessible healthcare and education.
+- 🤝 Learning to lead as well as build — across **Rotaract, IEEE RAS, and student initiatives**.
+- ⚡ Philosophy: **Learn deeply. Build deliberately. Keep improving.**
 
-- **Strengths:** Leadership & team coordination • Problem-solving mindset • Learn by building
-- **Focus:** Futuristic, dark-themed, performance-first web experiences
+## 🧰 Tech & Tools
 
----
+<div align="center">
 
-## Tech Stack (core)
+**Languages & Frontend**
 
-<p>
-  <img src="https://img.shields.io/badge/C-0d1224?style=for-the-badge&logo=c&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Java-0d1224?style=for-the-badge&logo=openjdk&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/JavaScript-0d1224?style=for-the-badge&logo=javascript&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/HTML5-0d1224?style=for-the-badge&logo=html5&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/CSS3-0d1224?style=for-the-badge&logo=css3&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/React-0d1224?style=for-the-badge&logo=react&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Next.js-0d1224?style=for-the-badge&logo=nextdotjs&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/TailwindCSS-0d1224?style=for-the-badge&logo=tailwindcss&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Firebase-0d1224?style=for-the-badge&logo=firebase&logoColor=16f2b3" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css,react,nextjs,tailwind,bootstrap&perline=12" alt="Languages and frontend technologies" />
+
+**Backend, Data & Cloud**
+
+<img src="https://skillicons.dev/icons?i=flask,firebase,sqlite,aws,cloudflare,docker,vercel,wordpress&perline=8" alt="Backend, data and cloud technologies" />
+
+**Developer Workflow & Design**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&perline=5" alt="Development and design tools" />
+
+</div>
+
+**Also working with:** PyTorch · scikit-learn · Google Gemini · Streamlit · n8n · ESP32 / IoT
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🥗 [EatWise India](https://github.com/evotyindia/EatWise-Project)
+
+An AI-powered nutrition companion built for India. Analyze food labels, explore ingredients, and discover healthier choices with local context.
+
+**Stack:** Next.js · TypeScript · Firebase · Gemini AI
+
+[**Live App**](https://eatwise.evotyindia.me) · [**Source**](https://github.com/evotyindia/EatWise-Project)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [TruthLens AI](https://github.com/evotyindia/truthlens-ai)
+
+Document fact-checking workflow that extracts claims from PDFs, cross-checks them against web evidence, and produces audit reports.
+
+**Stack:** Python · Streamlit · Gemini · PyMuPDF
+
+[**Source**](https://github.com/evotyindia/truthlens-ai)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ [AI Contract Intelligence](https://github.com/evotyindia/gemini-legal-agent)
+
+An educational multi-agent system for reviewing contracts, spotting potentially risky clauses, comparing versions, and preparing summaries.
+
+**Stack:** Python · Gemini · Streamlit · SQLite
+
+[**Source**](https://github.com/evotyindia/gemini-legal-agent)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 [FileFortress](https://github.com/evotyindia/FileFortress-Project)
+
+A privacy-first browser application exploring client-side file encryption, local cryptography, and approachable security UX.
+
+**Stack:** Web Crypto API · Web Development · Genkit
+
+[**Source**](https://github.com/evotyindia/FileFortress-Project)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ [Constitution Model Suite](https://github.com/evotyindia/Constitution-Model)
+
+A legal-tech learning suite combining a web interface, Python backend, and an AI voice assistant.
+
+**Stack:** Next.js · Flask · Python · AI
+
+[**Source**](https://github.com/evotyindia/Constitution-Model)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ [Smart University Automation](https://github.com/evotyindia/smart_university_management_n8n)
+
+Five connected n8n workflows for registration, attendance, assignment grading, alerts, and certificates.
+
+**Stack:** n8n · Google Workspace · Gemini
+
+[**Source**](https://github.com/evotyindia/smart_university_management_n8n)
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>More tools I use</b></summary>
-<br/>
+<summary><b>✨ More projects & experiments</b></summary>
 
-<p>
-  <img src="https://img.shields.io/badge/AWS%20EC2-0d1224?style=for-the-badge&logo=amazonec2&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/WordPress-0d1224?style=for-the-badge&logo=wordpress&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/IoT%20%28Sensors%20%26%20MCUs%29-0d1224?style=for-the-badge&logo=arduino&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Git-0d1224?style=for-the-badge&logo=git&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/GitHub-0d1224?style=for-the-badge&logo=github&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/VS%20Code-0d1224?style=for-the-badge&logo=visualstudiocode&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Canva-0d1224?style=for-the-badge&logo=canva&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Google%20Cloud%20Vision%20API-0d1224?style=for-the-badge&logo=googlecloud&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/DeepSeek%20R1-0d1224?style=for-the-badge&logo=deepseek&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Vercel-0d1224?style=for-the-badge&logo=vercel&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Google%20Colab-0d1224?style=for-the-badge&logo=googlecolab&logoColor=16f2b3" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-0d1224?style=for-the-badge&logo=huggingface&logoColor=16f2b3" />
-</p>
+- [StudySnap](https://github.com/evotyindia/StudySnap-nwprototype) — high-fidelity prototype for an AI-inspired student dashboard.
+- [WanderAI Frontend](https://github.com/evotyindia/wanderai_frontend_project) — responsive travel-planning interface and itinerary flow.
+- [Responsive E-Commerce Website](https://github.com/evotyindia/Responsive-E-Commerce-Website) — e-commerce interface work.
+- [AuraBloom](https://github.com/evotyindia/AuraBloom_COSMETIC-WEBSITE) — cosmetics website and visual design experiment.
 
 </details>
 
----
+## 🔬 Currently Exploring
 
-## Featured Projects
+**MediFusion** — a research-oriented medical AI project investigating image-based classification, symptom understanding, model confidence, and explainability. Exploring chest X-rays, brain MRI, knee X-rays, and kidney CT workflows. *Research prototype; not a clinical diagnostic tool.*
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>EatWise-Project</h3>
-      <p>AI-powered nutrition guide to help Indians make healthier food choices — label analysis, recipe suggestions, and personalized dietary advice.</p>
-      <p>
-        <a href="https://github.com/evotyindia/EatWise-Project"><img src="https://img.shields.io/badge/Repo-0d1224?style=for-the-badge&logo=github&logoColor=16f2b3" /></a>
-        <img src="https://img.shields.io/badge/TypeScript-0d1224?style=for-the-badge&logo=typescript&logoColor=16f2b3" />
-      </p>
-    </td>
-  </tr>
-</table>
+**Agrotech Alliance** — ideas for data-driven agriculture and smarter water use using sensing, connectivity, and IoT.
 
----
+## 🌟 Beyond the Code
 
-## GitHub Stats
+I enjoy the people side of technology too: coordinating teams, bringing ideas to life, and helping communities learn and build.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=evotyindia&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evotyindia&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- **Secretary** — Rotaract Club of The NorthCap University
+- **Chairperson** — IEEE Robotics & Automation Society, NCU Student Branch
+- Involved in student innovation, quality initiatives, event coordination, and design.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=evotyindia&theme=tokyonight&hide_border=true" />
-</p>
+## 📊 GitHub Activity
 
----
+<div align="center">
 
-## Activity Graph
+<img src="https://github-readme-stats.vercel.app/api?username=evotyindia&show_icons=true&theme=tokyonight&hide_border=true&title_color=7F7FFF&icon_color=7F7FFF" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=evotyindia&layout=compact&theme=tokyonight&hide_border=true&title_color=7F7FFF" height="170" alt="Top GitHub languages" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=evotyindia&theme=tokyo-night&hide_border=true&area=true" />
-</p>
+<img src="https://streak-stats.demolab.com?user=evotyindia&theme=tokyonight&hide_border=true&ring=7F7FFF&fire=7F7FFF" alt="GitHub activity streak" />
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=evotyindia&theme=tokyo-night&hide_border=true&area=true&color=7F7FFF&line=7F7FFF&point=FFFFFF" width="95%" alt="Contribution activity graph" />
 
-## Connect
+</div>
 
-<p align="center">
-  <a href="https://github.com/evotyindia"><img src="https://img.shields.io/badge/GitHub-evotyindia-0d1224?style=for-the-badge&logo=github&logoColor=16f2b3" /></a>
-  <a href="https://www.linkedin.com/in/evotyindia/"><img src="https://img.shields.io/badge/LinkedIn-evotyindia-0d1224?style=for-the-badge&logo=linkedin&logoColor=16f2b3" /></a>
-</p>
+> **Let's build something meaningful.** I'm always interested in conversations about thoughtful products, useful AI, developer tools, and ideas worth prototyping.
 
----
+<div align="center">
 
-## Fun (low-key)
+[![GitHub](https://img.shields.io/badge/Explore%20my%20work-181825?style=for-the-badge&logo=github&logoColor=white)](https://github.com/evotyindia?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-7F7FFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evotyindia/)
 
-<b>Ship ߺ:</b> I learn fast but I build even faster.
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:7F7FFF,100:101125" width="100%" alt="Footer" />
 
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=evotyindia&icon=0&color=16f2b3" />
-</p>
+</div>
