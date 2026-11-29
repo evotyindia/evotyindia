@@ -47,10 +47,6 @@ I'm **Aryan Yadav**, a BCA student at **The NorthCap University, Gurugram**, who
 
 ## 🚀 Featured Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🥗 [EatWise India](https://github.com/evotyindia/EatWise-Project)
 
 An AI-powered nutrition companion built for India. Analyze food labels, explore ingredients, and discover healthier choices with local context.
@@ -59,57 +55,6 @@ An AI-powered nutrition companion built for India. Analyze food labels, explore 
 
 [**Live App**](https://eatwise.evotyindia.me) · [**Source**](https://github.com/evotyindia/EatWise-Project)
 
-</td>
-<td width="50%" valign="top">
-
-### 🔎 [TruthLens AI](https://github.com/evotyindia/truthlens-ai)
-
-Document fact-checking workflow that extracts claims from PDFs, cross-checks them against web evidence, and produces audit reports.
-
-**Stack:** Python · Streamlit · Gemini · PyMuPDF
-
-[**Source**](https://github.com/evotyindia/truthlens-ai)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚖️ [AI Contract Intelligence](https://github.com/evotyindia/gemini-legal-agent)
-
-An educational multi-agent system for reviewing contracts, spotting potentially risky clauses, comparing versions, and preparing summaries.
-
-**Stack:** Python · Gemini · Streamlit · SQLite
-
-[**Source**](https://github.com/evotyindia/gemini-legal-agent)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 [FileFortress](https://github.com/evotyindia/FileFortress-Project)
-
-A privacy-first browser application exploring client-side file encryption, local cryptography, and approachable security UX.
-
-**Stack:** Web Crypto API · Web Development · Genkit
-
-[**Source**](https://github.com/evotyindia/FileFortress-Project)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏛️ [Constitution Model Suite](https://github.com/evotyindia/Constitution-Model)
-
-A legal-tech learning suite combining a web interface, Python backend, and an AI voice assistant.
-
-**Stack:** Next.js · Flask · Python · AI
-
-[**Source**](https://github.com/evotyindia/Constitution-Model)
-
-</td>
-<td width="50%" valign="top">
-
 ### ⚙️ [Smart University Automation](https://github.com/evotyindia/smart_university_management_n8n)
 
 Five connected n8n workflows for registration, attendance, assignment grading, alerts, and certificates.
@@ -117,10 +62,6 @@ Five connected n8n workflows for registration, attendance, assignment grading, a
 **Stack:** n8n · Google Workspace · Gemini
 
 [**Source**](https://github.com/evotyindia/smart_university_management_n8n)
-
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>✨ More projects & experiments</b></summary>
@@ -154,8 +95,6 @@ I enjoy the people side of technology too: coordinating teams, bringing ideas to
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=evotyindia&layout=compact&theme=tokyonight&hide_border=true&title_color=7F7FFF" height="170" alt="Top GitHub languages" />
 
 <img src="https://streak-stats.demolab.com?user=evotyindia&theme=tokyonight&hide_border=true&ring=7F7FFF&fire=7F7FFF" alt="GitHub activity streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=evotyindia&theme=tokyo-night&hide_border=true&area=true&color=7F7FFF&line=7F7FFF&point=FFFFFF" width="95%" alt="Contribution activity graph" />
 
 </div>
 
